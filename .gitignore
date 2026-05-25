@@ -1,0 +1,16 @@
+# Telemetria especifica de hardware (Generada dinamicamente)
+ia_prompt.md
+
+# Copias de seguridad especificas de la maquina local
+backups/*.reg
+backups/*.backup
+backups/Startup_Backup_Folder/
+backups/startup_backup.reg
+backups/GraphicsDrivers_backup.reg
+backups/SystemProfile_backup.reg
+backups/GameBar_backup.reg
+
+# Archivos del sistema
+Thumbs.db
+Desktop.ini
+.DS_Store
